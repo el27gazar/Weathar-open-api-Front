@@ -1,0 +1,93 @@
+body{
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: white;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+/* منطقة العرض الرئيسية */
+#show{
+    background: #111827;
+    padding: 20px;
+    border-radius: 10px;
+    width: 70%;
+    margin: 20px auto;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+
+/* صندوق البحث */
+#search{
+    margin: 20px auto;
+}
+
+#txtsearch{
+    padding: 10px;
+    width: 250px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+}
+
+/* الأزرار */
+#btnseach{
+    padding: 10px 15px;
+    background: #22c55e;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-left: 5px;
+}
+
+#btnfav{
+    padding: 10px 15px;
+    background: #f97316;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-left: 5px;
+}
+
+/* قائمة المدن المفضلة */
+#favlist{
+    background: #111827;
+    width: 60%;
+    margin: 20px auto;
+    padding: 15px;
+    border-radius: 10px;
+    list-style: none;
+}
+
+#favlist h2{
+    color: #facc15;
+}
+
+#favlist li{
+    margin: 8px 0;
+}
+
+/* زر المقارنة */
+#comparebtn{
+    padding: 10px 20px;
+    background: #3b82f6;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* منطقة المقارنة */
+#compare{
+    background: #111827;
+    width: 70%;
+    margin: 20px auto;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+hr{
+    border: 1px solid #374151;
+}
